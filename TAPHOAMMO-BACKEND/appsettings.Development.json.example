@@ -1,0 +1,21 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "Google": {
+    "ClientId": "YOUR_GOOGLE_CLIENT_ID",
+    "ClientSecret": "YOUR_GOOGLE_CLIENT_SECRET"
+  },
+  "Email": {
+    "SmtpHost": "smtp.office365.com",
+    "SmtpPort": "587",
+    "SmtpUsername": "YOUR_EMAIL@domain.com",
+    "SmtpPassword": "YOUR_PASSWORD",
+    "FromEmail": "YOUR_EMAIL@domain.com",
+    "FromName": "TAPHOAMMO"
+  }
+}
+
